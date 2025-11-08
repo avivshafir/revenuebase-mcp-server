@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides access to RevenueBase's industry-leading email verification API. This server enables AI assistants and applications to verify business emails, including catch-all and firewall-protected domains, with over 99% accuracy.
 
+<a href="https://glama.ai/mcp/servers/@avivshafir/revenuebase-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@avivshafir/revenuebase-mcp-server/badge" alt="revenuebase-mcp-server MCP server" />
+</a>
+
 ## Features
 
 - **Real-time Email Verification**: Verify individual email addresses instantly
